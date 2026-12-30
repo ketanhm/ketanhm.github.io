@@ -4,6 +4,8 @@ icon: fas fa-info-circle
 order: 4
 ---
 
+My newer writing and a set of free planning tools are at [clptr.com](https://clptr.com).
+
 As a seasoned Senior Client Partner, I empower my clients to drive business outcomes through the strategic application of cutting-edge digital technologies. My expertise lies in accelerating revenue growth, streamlining processes, and reducing costs while ensuring regulatory compliance.
 
 I excel in building trusted relationships with executive clients, providing tailored consulting services that address their unique needs. By combining industry acumen with technical know-how, I craft comprehensive digital transformation programs that align seamlessly with clients' objectives.
