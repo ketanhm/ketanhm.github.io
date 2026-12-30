@@ -13,7 +13,7 @@ image:
   alt: "Hosting a free website or blog with GitHub Pages"
 ---
 
-[GitHub Pages](https://docs.github.com/en/pages) gives users, organizations, and repositories free public websites, hosted on GitHub's [github.io](http://github.io) domain. It runs on Jekyll behind the scenes, which makes it a great way to host a Jekyll site at no cost.
+[GitHub Pages](https://docs.github.com/en/pages) gives users, organizations, and repositories free public websites, hosted on GitHub's [github.io](https://github.io) domain. It runs on Jekyll behind the scenes, which makes it a great way to host a Jekyll site at no cost.
 
 [Jekyll](https://jekyllrb.com/) is a static site generator with built-in support for GitHub Pages and a simplified build process. It turns Markdown and HTML files into a complete static website, using the layouts you choose. It supports Markdown and Liquid, a templating language that loads dynamic content into your site.
 
