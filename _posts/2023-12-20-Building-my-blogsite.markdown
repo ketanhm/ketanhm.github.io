@@ -1,24 +1,28 @@
 ---
 layout: post
-title:  "Hosting a free website or blog using github pages"
-date:  2023-12-20 12:20:26 -0700
-categories: [Personal]
+title: "Hosting a Free Website or Blog Using GitHub Pages"
+date: 2023-12-20 12:20:26 -0700
+categories: [Technology]
 tags: []
-description: Hosting free blogsite on github.io domain
+description: "How to host a free website or blog on the github.io domain using GitHub Pages and Jekyll, with a simple publishing loop: edit locally, push, and go live."
 toc: false
-pin: 
 comments: false
+canonical_url: https://clptr.com/hosting-a-free-website-or-blog-using-github-pages
+image:
+  path: https://ketanhm.github.io/images/blogsite_cover.png
+  alt: "Hosting a free website or blog with GitHub Pages"
 ---
 
-[GitHub Pages](https://pages.github.com/) are public web pages for users, organizations, and repositories, that are freely hosted on GitHub’s github.io domain. GitHub Pages are powered by Jekyll behind the scenes, so they’re a great way to host Jekyll-powered website for free.
+[GitHub Pages](https://docs.github.com/en/pages) gives users, organizations, and repositories free public websites, hosted on GitHub's [github.io](http://github.io) domain. It runs on Jekyll behind the scenes, which makes it a great way to host a Jekyll site at no cost.
 
-[Jekyll](https://jekyllrb.com/) is a static site generator with built-in support for GitHub Pages and a simplified build process. Jekyll takes Markdown and HTML files and creates a complete static website based on your choice of layouts. Jekyll supports Markdown and Liquid, a templating language that loads dynamic content on your site.
+[Jekyll](https://jekyllrb.com/) is a static site generator with built-in support for GitHub Pages and a simplified build process. It turns Markdown and HTML files into a complete static website, using the layouts you choose. It supports Markdown and Liquid, a templating language that loads dynamic content into your site.
 
-Adding a Jekyll theme to your GitHub Pages allows to customize the look and feel of your site. 
+Adding a Jekyll theme to your GitHub Pages site lets you customize the look and feel without touching the underlying generator.
 
-![Building my blog](https://ketanhm.github.io/images/Build-blog.png){: w="700" h="400" }
+The publishing loop itself is simple: edit the repo locally, push to GitHub, and GitHub renders the site with Jekyll on GitHub Pages.
 
-You can preview your changes first locally and test the website. 
-A custom GitHub Actions workflow triggers the workflow (typically by a push to the default branch) to generate site automatically, when a new push is triggered. 
+![Workflow diagram showing code moving from a local repo to GitHub via git push, then built by Jekyll into a live site.](https://ketanhm.github.io/images/build_blog_flow.png){: w="2000" h="600" }
 
+You can preview your changes locally and test the site before it ever goes live. From there, a GitHub Actions workflow — typically triggered by a push to the default branch — rebuilds and republishes the site automatically, so the only manual step is the push itself.
 
+For another free tool you control yourself, see how to [run LLMs locally from the command line](/posts/Local-First-AI-CLI/).

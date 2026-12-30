@@ -1,28 +1,40 @@
 ---
 layout: post
-title:  "Mitigaging Technology Risk"
-date:  2013-06-18 12:20:26 -0700
-categories: [CIO]
+title: "Mitigating Technology Risk"
+date: 2013-06-18 12:20:26 -0700
+categories: [CXO]
 tags: [risk reduction]
-description: By integrating risk management into their technology strategies, organizations can better navigate uncertainties and enhance their enterprise stability and success
+description: "Accept, avoid, transfer, or reduce: four responses to technology risk, and how GRC, ISACA Risk IT, and NIST CSF help turn technical risk into business terms."
 toc: false
-pin: 
 comments: true
+canonical_url: https://clptr.com/mitigating-technology-risk
+image:
+  path: https://ketanhm.github.io/images/risk_cover.png
+  alt: "Mitigating Technology Risk"
 ---
 
-With proliferation of technologies, markets, mobility (form factors, Application hosting choices), Business owning Applications, Enterprise faces increased risks on all fronts – Cyber, Strategic, Reputational, Operational, Financial, and Compliance
+Every new technology platform, mobile device, hosting choice, and business unit running its own applications outside central IT expands the enterprise’s exposure on six fronts at once: cyber, strategic, reputational, operational, financial, and compliance risk. More surface area always means more risk. The only question is what to do about each piece of it.
 
-![Risk Management](https://ketanhm.github.io/images/Risk.png){: w="700" h="400" }
+## Four ways to respond to risk
 
-Broadly this area is called Governance, Risk Management and Compliance (GRC). When GRC role is functionally split, it is largely across following areas – Finance & Audit GRC, Technology GRC, and Legal GRC.
+That "what to do" question has exactly four answers.
 
-Each function and its business managers need to make choices of technology/systems (ideally with CIO office involvement) to mitigate risks and ensure compliance. To understand the impact of adverse event, one needs to establish the link between technology risk scenarios and ultimate business impact. 
+![Risk response wheel with four strategies: accept, avoid, transfer and reduce](https://ketanhm.github.io/images/risk_response_wheel.png){: w="2029" h="2160" }
 
-There are several approaches that can help enterprise describe IT risk in business terms. 
+Accept the risk when the cost of mitigating it is greater than the cost of it happening — this is a deliberate, documented decision, not the default that happens when nobody looked. Avoid it by not doing the risky thing at all — killing the project, the feature, or the vendor relationship that created the exposure. Transfer it to someone better positioned to hold it — insurance, contractual liability shifts, or a third party whose core business is managing that specific risk. Reduce it with controls that shrink either the likelihood or the impact — this is where most technology risk work actually lives: patching, access controls, redundancy, monitoring.
 
-ISACA’s Risk IT framework does not prescribe which framework to use for risk evaluation. One of risk evaluation framework classifies four business (application) risks–Availability, Access, Accuracy, and Agility (4A Framework). Enterprise needs to also build (& continuously evolve) in 3 core disciplines – technology foundation, risk governance process, and risk aware culture. 
+## Where GRC fits
 
-NIST helps organizations to better understand and improve their management of cybersecurity risk. Cybersecurity Framework (CSF) provides guidance to industry, government agencies, and other organizations to manage cybersecurity risks -to better understand, assess, prioritize, and communicate its cybersecurity efforts.
+Picking the right response for the right risk, consistently, is what the discipline of Governance, Risk Management, and Compliance (GRC) exists to structure. Where the GRC function is split, it's usually across three lanes: Finance & Audit GRC, Technology GRC, and Legal GRC — each with its own regulators, its own language, and its own tolerance for exposure.
 
+## Translate technical risk into business impact
 
-Executed well, enterprise builds effective risk management capability, and derives strategic business value.
+None of that works, though, until [technical risk gets translated into business impact](/posts/IT-Business-Alignment/). A security team saying "this system has a critical CVE" doesn't move a business leader; "this system going down costs us $2M a day in blocked transactions" does. ISACA's Risk IT framework doesn't mandate a specific method for that translation, but one widely used model scores application risk across four dimensions — Availability, Access, Accuracy, and Agility (the 4A framework) — giving business managers a shared vocabulary for what "risky" actually means for a given system. Underneath that scoring, the enterprise still needs three things built and continuously maintained: a solid technology foundation, a real risk governance process, and a culture that actually surfaces risk instead of hiding it.
+
+## A shared language for cybersecurity
+
+For the cybersecurity slice specifically, NIST's Cybersecurity Framework (CSF) gives a common structure to understand, assess, prioritize, and communicate the work — useful precisely because "cybersecurity risk" means something different to a network engineer, a general counsel, and a board member, and CSF gives all three a shared reference point.
+
+None of these frameworks is the point. The point is a clear answer, for every material risk on the books, to which of the four boxes it belongs in — and the discipline to revisit that answer as the risk, and the business, change.
+
+This post is part of a series on the [top 7 CIO priorities](/posts/CIO-Priorities/).

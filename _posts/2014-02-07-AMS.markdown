@@ -1,41 +1,50 @@
 ---
 layout: post
-title:  "Application Managed Services - improve application performance and achieve better business results"
-date:  2014-02-07 12:20:26 -0700
-categories: [CIO]
+title: "Application Managed Services: Beyond Keeping the Lights On"
+date: 2014-02-07 12:20:26 -0700
+categories: [CXO]
 tags: [cost optimization]
-description: 70-75% of CIO Spend goes towards infrastructure and transaction (keeping ligts-on) budgets. Utilizing AMS Outsourcing, dollars can be saved and used to fund strategic initiatives, innovation projects.
+description: "Up to 75% of CIO spend goes to keeping the lights on. See how Application Managed Services (AMS) cut that cost and free budget for strategic initiatives."
 toc: false
-pin: 
 comments: 
+canonical_url: https://clptr.com/application-managed-services-more-than-keeping-the-lights-on
+image:
+  path: https://ketanhm.github.io/images/ams_cover.png
+  alt: "Application Managed Services: More Than Keeping the Lights On"
 ---
-Typical organization spends 70%-75% of its technology budget on 2 areas: Infrastructure technology (foundational) and transaction technology (business operations, running processes).
 
-See my earlier [blog](https://ketanhm.github.io/posts/balance-time-cost-quality/)
+A typical organization spends 70–75% of its technology budget on two things: infrastructure technology and transaction technology — the foundational, keep-the-lights-on layers I wrote about [in an earlier post](/posts/balance-time-cost-quality/). Knowing where the money sits is one thing. Moving it is another, and Application Managed Services (AMS) is one of the most direct ways to do it.
 
-Service Providers offer Applications Managed Services(AMS) to maintain client applications and technology infrastructure, including Enterprise Resource Planning (ERP) software, legacy systems, portals and middleware. They may even provide hosting services. Clients benefit from providers knowledge of best practice processes, gaining cost reductions and optimized operations. Clients has the choice and flexibility of outsourcing support for select infrastructure, applications, or an entire infrastrucure/application portfolio.
+With AMS, a service provider takes on the maintenance of client applications and infrastructure — ERP software, HCM, legacy systems, portals, middleware, sometimes hosting itself — and brings its own best practices to the job. Clients get cost reduction and more optimized operations in return, and they choose the scope: a single application, a slice of infrastructure, or an entire portfolio. Priced as a fixed, services-based model, AMS turns a variable maintenance budget into a predictable one — which is what actually lets a CIO shift investment from upkeep to innovation, rather than just hoping for slack to appear.
 
-Using a services-based, fixed price model, AMS helps clients shift application investments from maintenance to innovation, providing predictable, cost-effective services that can adjust with changing business needs.  
+## The four stages of AMS
 
-Steps involved in AMS Outsourcing
-- Assess and align in-scope applications
-- Transition applications responsibility
-- Transform the support organization, select services and applications to a managed environment
-- Provide ongoing management
+That shift happens through four stages, not one handoff.
 
-![AMS Steps](https://ketanhm.github.io/images/ams-steps.png){: w="700" h="400" }
+![Four-step IT lifecycle process flowchart showing Transition, Manage and Operate, Maintain, and Enhance phases.](https://ketanhm.github.io/images/ams_lifecycle.png){: w="2400" h="672" }
 
+Transition moves the applications and the responsibility for them — application transfer, application migration, and the organizational transformation needed to actually let go of day-to-day ownership. Manage & Operate is where the steady-state work lives: services management (program management, governance, SLAs), request fulfillment (functional support, access management), and supplier management, including service continuity. Maintain keeps things running — availability management, service restoration, minor upgrades, performance improvements. Enhance is where the provider earns its keep long-term, delivering both minor and major application enhancements instead of just holding the line.
 
-Benefits to client:
+## What the client gets
+
+Done well, the client sees:
+
 - Reduced spend
-- Free up staff for strategic/innovation projects
-- Increased visibility into the applications portfolio and its alignment to business priorities
-- Scalability to manage capacity surges and drops, Skillsets availability
-- Improves service reliability, with rigorous service levels, business process KPIs, and automation 
+- Staff freed up for strategic and innovation projects instead of maintenance
+- Better visibility into the applications portfolio and how well it's aligned to business priorities
+- Scalability to absorb capacity surges and drops, and access to skills that would be hard to staff permanently
+- More reliable service, backed by rigorous service levels, business-process KPIs, and automation
 
-Role of Service Desk for providing IT-as-a-service:
-AMS is optimized using global delivery model, customized for unique client needs with a blend of onsite, onshore, nearshore delivery. It incorporates the industry-proven Information Technology Information Library (ITIL) framework. ITIL provides a framework that gives IT teams the flexibility and stability they need to support the business successfully. IT service management (ITSM), is how supplier manages the end-to-end delivery of contracted services to its client. 
+## Why the service desk matters
 
-![Service Desk in AMS](https://ketanhm.github.io/images/servicedesk.png){: w="700" h="400" }
+None of that works without a service desk that actually functions as the system of record for everything happening underneath it.
 
+![Diagram illustrating the ITIL service support chain and tiered support organization with global delivery blend.](https://ketanhm.github.io/images/service_desk_model.png){: w="2600" h="1320" }
 
+Every issue enters through the Service Desk — via monitoring tools, self-help, or a live agent — and flows through a defined ITIL chain: Incident management contains the immediate problem, Problem management finds the root cause behind repeat incidents, Change management controls how a fix gets approved and scheduled, Release ships it, and Configuration records what changed, feeding all of it back into a single Configuration Management Database. Every stage produces its own reports and audit trail, which is what turns "we fixed it" into something a compliance team can actually verify later.
+
+Underneath that process sits a tiered organization: L1 agents triage, L2 and L3 specialists handle application support (grouped by domain — custom apps, ERP/HCM systems, systems of record and engagement, web and content management, analytics, sales and marketing tools) and infrastructure support (messaging, databases, web platforms, cloud operations, data centers, servers, storage, networking) separately. This is usually delivered through a blend of onsite, onshore, and nearshore resources — [global delivery](/posts/cost-reduction/) optimized for the specific mix of skills each client actually needs, not a one-size-fits-all model.
+
+## Turning upkeep into innovation
+
+The 70–75% figure at the top of this post is an observation. AMS, run through this lifecycle and this support structure, is how a CIO acts on it: it turns keep-the-lights-on spend into a predictable, service-level-backed cost and frees the difference to fund whatever comes next.

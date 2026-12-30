@@ -1,30 +1,35 @@
 ---
 layout: post
-title:  "Hospitality IT: How focusing on Digital improves NRevPAR!"
-date:  2016-08-06 12:20:26 -0700
+title: "Hospitality IT: How Digital Strategy Drives NRevPAR"
+date: 2016-08-06 12:20:26 -0700
 categories: [Technology]
 tags: [hospitality, revenue growth]
-description: Using technology and data to drive NRevPAR improvements in hospitality industry
+description: "How hotels use technology, data, and a digital strategy to win direct bookings, cut distribution costs, and improve net revenue per available room (NRevPAR)."
 toc: false
-pin:
 comments: true
+canonical_url: https://clptr.com/hospitality-it-how-digital-strategy-drives-nrevpar
+image:
+  path: https://ketanhm.github.io/images/hospitality_it_cover.png
+  alt: "Hospitality IT: How Digital Strategy Drives NRevPAR"
 ---
 
-![Technology in Hospitality](https://ketanhm.github.io/images/hotel-it.jpeg){: w="700" h="400" }
+Every hotel booking arrives through one of two economic paths, and they don't cost the same. A booking through an Online Travel Agency (OTA) or a retail travel agency's Global Distribution System (GDS) typically hands 15–25% of the room rate straight to the intermediary as commission. A booking through the hotel's own site — **Brand.com** — keeps nearly all of it. That difference is why marketing and IT strategy have to move together: driving direct bookings through search, meta-search, social, and mobile isn’t a branding exercise. It’s a distribution-cost decision with a direct line to the P&L.
 
-Hotel companies need to align Marketing and IT Strategies to drive direct bookings (Search/Meta-Search, Social Media & Mobile), vis-a-vis bookings through Online Travel Agency (OTA Commissions) or retail travel agencies (GDSs).
+## How travelers book today
 
-Convergence of social networks, location-based services, and Mobile computing (“SoLoMo” ) provides ability to engage with the consumer in real-time and monetize that traffic. “Consumer journey” and buying behavior has changed massively in recent years.
+The consumer side of that decision has changed just as much as the economics. The convergence of social networks, location-based services, and mobile computing — "SoLoMo" — lets hotels engage travelers in real time and monetize that attention, just as buying behavior shifts from a single travel-agent conversation to constant, mobile-first research.
 
-Google[^1] has defined “Micro-Moments” in travel purchase process:
+## Four micro-moments in the travel journey
 
-- **I want-to-get-away moments**
-- **Time-to-make-a-plan moments** 
-- **Let’s-book-it moments**
-- **Can’t-wait-to-explore moments**
+Google has defined four "micro-moments" in the travel purchase journey, and each calls for a different kind of digital engagement:
 
-[^1]: https://www.thinkwithgoogle.com/articles/micro-moments-travel-customer-journey.
+- **I-want-to-get-away moments** — pure inspiration, browsing without a destination yet, where the win is showing up in the dream.
+- **Time-to-make-a-plan moments** — active research and comparison, where the win is being the answer, not just an option.
+- **Let's-book-it moments** — the decision is made and the traveler is choosing where to complete it, where the win is being the easiest, cheapest-feeling place to say yes.
+- **Can't-wait-to-explore moments** — post-booking and in-destination, where the win is staying present enough to earn the next trip too.
 
-Increase of direct consumer interaction from Brand.com (Ecommerce) directly contributes to improved bottom line.  Reducing distribution cost results in increased Net Revenue per Available Room (NRevPAR), a key metric on management dashboard.
+## Why NRevPAR matters more than RevPAR
 
-A well thought out Digital strategy can help repeated engagement with consumer at low/nil distribution cost. And of course helps with NRevPAR & EBITA.
+Capturing more of that journey directly — instead of losing it to an OTA at moment one and paying for it at moment three — is what increases Net Revenue per Available Room (NRevPAR), the metric that actually reflects revenue net of what it cost to acquire the booking. It's also why NRevPAR, not just RevPAR, belongs on the management dashboard: two hotels can post identical occupancy and rate and still have meaningfully different economics once distribution cost is subtracted out.
+
+A [digital strategy](https://clptr.com/digital-transformation-strategy) that owns more of the consumer journey, through repeated, low-cost engagement in the moments above, is what moves NRevPAR and, with it, EBITDA. That is the business case for **"[going digital](/posts/Benefits-Digital-Transformation/)"** in hospitality. Everything else is tactics.

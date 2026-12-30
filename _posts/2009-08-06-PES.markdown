@@ -1,40 +1,59 @@
 ---
 layout: post
-title:  "Product Engineering Services "
-date:  2009-08-06 12:20:26 -0700
+title: "Product Engineering Services: The Case for Outsourcing NPD"
+date: 2009-08-06 12:20:26 -0700
 categories: [Technology]
 tags: [Product Engineering Services, hitech-manufacturing]
-description: PES or ER&D helps enterprises improve product development speed, decrease launch budgets and reduce time-to-volume
+description: "How product engineering services and outsourced ER&D help enterprises speed up new product development, lower launch budgets, and reduce time-to-volume."
 toc: false
-pin: 
 comments: true
+canonical_url: https://clptr.com/product-engineering-services-the-case-for-outsourcing-npd
+image:
+  path: https://ketanhm.github.io/images/pes_cover.png
+  alt: "Product Engineering Services: The Case for Outsourcing NPD"
 ---
-New product development (NPD) or introduction (NPI) involves bringing a new product, service, idea, or technology to the market. This process is typically managed by the engineering or product department within an enterprise.
 
-Product engineering services cover a wide range of activities, including the design, development, testing, and launch of innovative products. These can be physical products, such as biomedical devices, automotive components, computing hardware, industrial equipment, and energy solutions, or digital products like software and platforms. 
+Every new product carries the same three risks: it ships too late, it costs too much to build, or it fails to hold up once it's in the market. New Product Development (NPD) — sometimes called New Product Introduction (NPI) — is the engineering and product organization's answer to all three, and it is usually the single biggest lever a company has over how fast an idea becomes revenue.
 
-Outsourced Product Engineering Services (PES) or Engineering Research and Development (ER&D) services are accelerating the transformation of ideas into market-ready products. Historically, large Original Equipment Manufacturers (OEMs) and Independent Software Vendors (ISVs) have outsourced activities like testing, validation, and compliance, while retaining core intellectual property (IP) development and product management roadmaps in-house. In the CIO organization (Information Technology), approximately 46-50% of activities may be outsourced, whereas in Product Engineering organization, this figure has been less than 20%. PES is becoming an increasingly popular offering from major Technology Services providers.
+The catch is that most enterprises can't resource NPD entirely in-house. Building physical products — biomedical devices, automotive components, computing hardware, industrial equipment, energy systems — or digital ones — software and platforms — takes design, development, testing, validation, and compliance work at a scale and cadence that's expensive to staff permanently. This is where Outsourced Product Engineering Services (PES), also called Engineering Research and Development (ER&D), come in: specialized partners take on defined slices of the NPD lifecycle so internal teams can stay focused on what shouldn't be outsourced — core IP and the product roadmap.
 
-## Benefits of Outsourced PES
+That focus shows up in the numbers. CIO organizations already outsource an estimated 46–50% of their activity, while product engineering organizations outsource less than 20%. That gap is exactly why PES has become one of the fastest-growing offerings among [major technology services providers](/posts/cost-reduction/) — there's a lot of room left to capture.
 
-![PES Benefits](https://ketanhm.github.io/images/pes.png){: w="700" h="400" }
+## Where PES pays off across the product lifecycle
 
+![A table mapping business needs and engineering drivers to PES product engineering solutions for new product introduction.](https://ketanhm.github.io/images/pes_benefits.png){: w="3000" h="1660" }
 
+Plot a product's revenue against time and you get the classic S-curve: incubation, growth, maturity, decline. PES changes the shape of that curve in three places. It accelerates launch, shrinking the time spent in the unprofitable incubation phase. It steepens growth, turning a good ramp into a faster, more profitable one. And late in the curve, it extends the lifecycle, stretching returns further into maturity before decline sets in. None of this requires a bigger product team — it requires the right work going to the right partner at the right stage.
 
-## PES impact on Product Life Cycle (S-curve)
+## What PES actually solves
 
-![S-Curve Impact](https://ketanhm.github.io/images/s-curve.png){: w="700" h="400" }
+![Product lifecycle chart comparing organic launch versus growth with PES across incubation, maturity, and decline stages.](https://ketanhm.github.io/images/s_curve.png){: w="2800" h="1776" }
 
-## Stage-gate in NPD
+Strip away the jargon and enterprises turn to PES for four recurring reasons:
 
-The Stage Gate Process, also known as the Phase Gate Process, navigates the product development journey through several sequential phases. The complexity of new product development (NPD) can stem from various factors, such as technological uncertainty, the number of components, systems and subsystems, and the involvement of multiple organizations. These factors can challenge the project team’s ability to manage evolving requirements. Stage Gate Process is well-suited for NPD, and Agile methodologies are leveraged within each phase. Product Engineering Services (PES) can be applied at any stage, ensuring an optimal balance of delivery locations, costs, and skill availability.
+- Accelerate the NPI cycle. Development and testing time compress when work runs globally instead of sequentially in one location, backed by a larger pool of skilled engineers on demand.
+- Lower the NPI budget. Blended offshore/onshore FTE rates cost less than an all-onshore team, and remote access to test hardware cuts the capital tied up in proto and pilot units.
+- Protect quality. Skilled, location-specific resources — onsite for prototypes and pilots, offshore for regression — mean unit, system, and certification testing (multiple OS, RF, reliability) gets done thoroughly, not just quickly.
+- Protect IP. Vendor FTEs distributed across global delivery centers, working inside clean rooms or restricted offshore development centers (ODCs), keep sensitive design work secure even when it is outsourced.
 
-## Example of a New Device (e.g. server/storage) stage gate
+## Stage-gate: the framework PES plugs into
 
-![New Device Launch Stage-gate](https://ketanhm.github.io/images/device-sg.png){: w="700" h="400" }
+New product development rarely fails for lack of ambition — it fails when technological uncertainty, a growing count of components and subsystems, or too many organizations touching the same requirements overwhelm the project team's ability to manage change. The Stage-Gate (or Phase-Gate) Process exists to contain that complexity: it breaks NPD into sequential phases, each with [Agile execution](/posts/Agility.mardown/) inside it, and a gate at the end of each phase where the project earns the right to proceed.
 
-## Example of New Software launch stage gate
+PES doesn't replace this framework — it slots into it. At every gate, a PES partner can be brought in for the delivery locations, cost structure, and skills the phase actually needs, rather than forcing one internal team to flex across all of them.
 
-![Software Launch Stage-gate](https://ketanhm.github.io/images/software-sg.png){: w="700" h="400" }
+## Hardware example: a new server or storage device
 
+![Hardware stages: concept, definition, design, integration, validation, mfg verification, ramp](https://ketanhm.github.io/images/device_stagegate.png){: w="3200" h="1000" }
 
+A hardware launch moves through seven gates — **Concept, Definition, Design, Integration, Validation, Manufacturing Verification, Ramp** — starting with portfolio and market assessment and ending with "clear to ship" and volume production readiness. PES is typically heaviest in Design, Integration, and Validation, where prototype builds, sub-system testing, and certification are the most resource-intensive and the most parallelizable across locations.
+
+## Software example: a new release
+
+![A software development lifecycle workflow diagram showing stages from Alpha Release to Release to Manufacturing.](https://ketanhm.github.io/images/software_stagegate.png){: w="3200" h="600" }
+
+Software follows its own gate sequence — **Alpha Release, Beta 1, Code Complete, Beta 2, Zero Bug Bounce, Release Candidate, Release to Manufacturing (RTM)**. Here PES earns its keep between Code Complete and RTM: the regression testing, bug triage, and release validation that scale with build volume, not with headcount an enterprise wants to carry permanently.
+
+## The takeaway
+
+PES isn’t about handing over the product. It’s about not building a large, permanent engineering bench for work that is episodic by nature. Applied at the right stage-gate, it shortens time-to-volume, protects margin, and still leaves IP and roadmap decisions exactly where they belong: in-house.

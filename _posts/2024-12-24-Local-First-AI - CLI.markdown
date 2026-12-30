@@ -1,76 +1,68 @@
 ---
 layout: post
-title:  "Running LLMs locally, without subscribing to paid plans using CLI"
-date:  2024-12-24 12:20:26 -0700
+title: "Run LLMs Locally from the Command Line, for Free"
+date: 2024-12-24 12:20:26 -0700
 categories: [Technology]
 tags: [revenue growth, cost optimization]
-description: How to build a ChatGPT-alternative that runs completely local and is 100% offline. 
+description: "How to run large language models locally from the command line with Ollama: a private, ChatGPT-style alternative that works offline and needs no subscription."
 toc: false
-pin: 
 comments: true
+canonical_url: https://clptr.com/running-llms-locally-via-cli-without-paying-for-a-subscription
+image:
+  path: https://ketanhm.github.io/images/local_llm_cli_cover.png
+  alt: "Command prompt interface showing ollama commands to run large language models locally offline with privacy."
 ---
 
-Running LLMs (that are open weights or open source) on local/on-premise computer has few benefits:
+Running [open-weight or open-source LLMs](/posts/Gen-AI-FM/) on your own computer pays off in several ways:
 
-- **Data Privacy and security**: private data remains on your device, as it doesn’t need sending data over the internet to the cloud
+- **Data Privacy and Security**: Private data stays on your device because it never has to travel to the cloud
 - **Offline Capability**: Once downloaded, models can run without the internet
-- **No paid subscriptions**: Computer and inference is on your machine hence no additional cost for your application (important for token-intensive applications)
-- **Speed Increase**:  Depending on your desk/laptop hardware(slower inference, without GPU/NPU), you may see potential speed increase due to no HTTP call overheads
+- **No paid subscriptions**: Inference runs on your own machine, so there are no per-token fees, which matters for token-intensive applications
+- **Speed Increase**: With a capable GPU or NPU, responses can come back faster because there is no network round trip. Without one, expect slower inference
 - **Customization**: Local deployment allows custom modifications to models
 
-There are many open-source tools for hosting open weights LLMs locally for inference - command line interface (CLI) or full GUI based. 
+There are many open-source tools for hosting open-weight LLMs locally for inference, either through a command line interface (CLI) or a full GUI. A few popular ones are GPT4All, Jan.ai, and Ollama.
 
-Few popular are GPT4ALL, Jan.ai, Ollama. 
-
-It is easy to set up local-first AI, running open-source FMs directly on your computer.
-
-On a windows laptop, I chose Ollama and Open WebUI as runners for LLMs.
+Setting up local-first AI is easy. On a Windows laptop, I chose Ollama to run the models and [Open WebUI as the interface](/posts/Local-First-AI-GUI/).
 
 ## What is Ollama?
-It’s an open-source tool and one of the most active inference server in the open source community. It allows you to run LLMs or SLMs on your local machine, and is optimized for both CPU’s and GPU’s. One can use it to download foundation models directly, and it provides a library of quantized models, which are optimized versions of the models at the cost of some quality loss. That means that you can choose your trade off between speed and quality depending of your needs. It comes with an OpenAI-compatible API, so it can works with many existing applications, and it makes it easy to swap in the model you’re using when working locally or deploying to production.
 
-Ollama runs as a native Windows application (wsl not needed), and has support for NVIDIA and AMD Radeon GPU.
+It’s an open-source tool and one of the most active inference servers in the open-source community. It allows you to run LLMs or SLMs on your local machine, and is optimized for both CPUs and GPUs. You can use it to download foundation models directly, and it offers a library of quantized models: smaller, faster versions that give up some quality. That lets you choose the trade-off between speed and quality that suits your needs. It comes with an OpenAI-compatible API, so it can work with many existing applications, and it makes it easy to swap in the model you’re using when working locally or deploying to production.
 
-Set up instructions at: [Ollama](https://www.ollama.com)
+Ollama runs as a native Windows application (WSL not needed), and has support for NVIDIA and AMD Radeon GPUs. Setup instructions are at: [Ollama](https://www.ollama.com)
 
-List of models available for download on [Models Library](https://www.ollama.com/library)
+A list of models available for download is on the [Models Library](https://www.ollama.com/library)
 
-[1/25/2025 update], Deepseek-r1 is among the most popular with 1.4MN+ pulls
+Update (1/25/2025): DeepSeek-R1 is among the most popular, with more than 1.4 million pulls.
 
+Once Ollama is installed, it is very easy to run from either Windows command-line shells: Command shell or PowerShell.
 
+**Basic Ollama commands and output**:
 
-Once Ollama is installed, it is very easy to run from either Windows command-line shells: 
-Command shell or PowerShell 
+![Basic Ollama commands and their output](https://ketanhm.github.io/images/ollama-commands.png){: w="1132" h="814" }
 
-## Basic Ollama commands and output:
+Four commands cover most of what you need day to day: ollama -v checks the installed version. ollama list shows every model you've already downloaded, with its size and when it was last modified. ollama ps shows which models are currently loaded and running. And ollama run &lt;model> starts an interactive session with that model — typing /? inside the session lists the available in-session commands, like /save to checkpoint your session or /clear to reset its context.
 
-![Ollama Commands](https://ketanhm.github.io/images/ollama-commands.png){: w="700" h="400" }
+## Examples Using the Command Line Interface (CLI)
 
-## Examples using Command Line Interface (CLI)
+**Text Summarization 1:** Summarizing a large text file, e.g., monopoly.txt.
 
-**Text Summarization 1** summarizing a large text file e.g. monopoly.txt
+![Ollama command line summarizing a text file](https://ketanhm.github.io/images/txtgen1.png){: w="1615" h="388" }
 
-![Summarization](https://ketanhm.github.io/images/txtgen1.png){: w="700" h="700" }
+Note: The ‘&lt;’ operator didn’t work in PowerShell, but works in the command shell.
 
+**Text Summarization 2**: Summarize the Git User Manual (4K lines long)
 
-Note: The ‘<’ operator didn’t work in Powershell, but works on command shell
+Download the user manual here: [Git User Manual](https://github.com/git/git/blob/master/Documentation/user-manual.txt)
 
+![Ollama command line summarizing the Git user manual](https://ketanhm.github.io/images/txtgen2.png){: w="1645" h="622" }
 
-**Text Summarization 2**  summarize Git User Manual (4K lines long)
-Download user manual here [Git User Manual](https://github.com/git/git/blob/master/Documentation/user-manual.txt)
+**Content Creation:** Write an article, a blog post, or marketing copy — here, redirecting the model's output straight into a file.
 
-![Summarization](https://ketanhm.github.io/images/txtgen2.png){: w="700" h="700" }
+![Ollama command redirecting generated content to a file](https://ketanhm.github.io/images/create-content.png){: w="1515" h="85" }
 
+![Text file output of a blog post generated by a local LLM](https://ketanhm.github.io/images/blogtxt.png){: w="2550" h="925" }
 
-**Content Creation:** Write an article, or blog post, or create copy
+**Answering Questions:** Ask a question and let Gen AI offer a recommendation
 
-
-![content creation](https://ketanhm.github.io/images/create-content.png){: w="700" h="700" }
-
-
-![Create Blog](https://ketanhm.github.io/images/blogtxt.png){: w="700" h="700" }
-
-**Answering Questions:** Ask question and let Gen AI offer recommendation
-
-![Question & Recommendation](https://ketanhm.github.io/images/question-recommendation.png){: w="700" h="700" }
-
+![Ollama command line answering a question with recommendations](https://ketanhm.github.io/images/question-recommendation.png){: w="2553" h="1516" }

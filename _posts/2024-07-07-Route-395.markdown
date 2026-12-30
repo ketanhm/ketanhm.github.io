@@ -1,36 +1,50 @@
 ---
 layout: post
-title:  "US 395 - a drive along California Scenic Route"
-date:  2024-07-07 12:20:26 -0700
+title: "US 395: A Drive Along One of California's Scenic Routes"
+date: 2024-07-07 12:20:26 -0700
 categories: [Personal]
 tags: []
-description: US Route 395, running along the eastern side of the Sierra Nevada, traverses both arid deserts and alpine mountains, with chiseled summits soaring 10,000 feet above sea level.
+description: "A road trip along US Route 395 on the eastern Sierra Nevada: Mammoth Lakes, Yosemite, Bodie ghost town, Mono Lake tufa towers, and ancient bristlecone pines."
 toc: false
-pin: 
 comments: 
+canonical_url: https://clptr.com/us395-a-drive-along-one-of-californias-scenic-routes
+image:
+  path: https://ketanhm.github.io/images/route395_cover.png
+  alt: "US 395: A Drive Along One of California's Scenic Routes"
 ---
-Compared to California’s more famous routes like the Pacific Coast Highway or the Redwood Highway, Route 395 is a hidden gem. Though less traveled, it offers an abundance of scenic beauty and activities: ghost towns, filming locations, ski and lake resorts, tufa formations, and the seasonal Tioga Pass leading to Yosemite National Park. This picturesque route traces the eastern slope of the Sierra Nevada, promising a memorable journey.
 
-State Route 14 links Los Angeles to the northern Mojave Desert, passing through Angeles National Forest. The northern segment, from Palmdale to US 395, is officially named the **Aerospace Highway**. This area is base to Edwards AFB, **Mojave Air and Space Port**, aerospace design firms, flight test and research companies, and the wind industry. It also features an airport (IATA: MJV) - the facility used for first horizontal launch of reusable spacecraft - SpaceShipOne. 
+![Sunset glow on Mono Lake tufa towers and snow-capped Sierra Nevada mountains reflecting in the calm water.](https://ketanhm.github.io/images/tufas.jpg){: w="3240" h="2160" }
 
-While most of these facilities are restricted, the most intriguing sight from the highway is the **Airplane Boneyards** — a storage area for commercial airliners where planes are retired due to space availability and the dry, low-humidity desert conditions. As you pass Mojave, you can see the **Tehachapi Pass wind farm** on the left. This is one of the first large-scale wind farms in the U.S., boasting over 4,700 wind turbines.
+The Pacific Coast Highway and the Redwood Highway get the fame, but Route 395 is California's hidden gem. It traces the eastern slope of the Sierra Nevada past ghost towns, filming locations, ski and lake resorts, tufa formations, and the seasonal Tioga Pass into Yosemite National Park.
+
+State Route 14 links Los Angeles to the northern Mojave Desert, passing through Angeles National Forest. The northern segment, from Palmdale to US 395, is officially named the **Aerospace Highway**. This area is home to Edwards AFB, **Mojave Air and Space Port**, aerospace design firms, flight test and research companies, and the wind industry. It also has an airport (IATA: MHV), the facility used for the first horizontal launch of a reusable spacecraft, SpaceShipOne.
+
+While most of these facilities are restricted, the most intriguing sights from the highway are the **airplane boneyards**, where commercial airliners are retired and stored thanks to the open space and the dry, low-humidity desert air. As you pass Mojave, you can see the **Tehachapi Pass wind farm** on the left. This is one of the first large-scale wind farms in the U.S., boasting over 4,700 wind turbines.
 
 Before reaching US 395, you’ll pass through the scenic **Red Rock Canyon State Park**, known for its stunning cliffs, buttes, and spectacular rock formations.
 
-![Route 395 Collage](https://ketanhm.github.io/images/us395-collage.jpeg){: w="700" h="400" }
+![Photo collage of sights along US Route 395 in California](https://ketanhm.github.io/images/us395-collage.jpeg){: w="1819" h="1819" }
 
-**Mammoth Lakes**
-Our base for the trip was Mammoth Lakes, a town nestled in California’s Sierra Nevada mountains. It’s famous for Mammoth Mountain, which offers skiing during the season, and the [Devils Postpile National Monument](https://www.nps.gov/depo/index.htm), known for its basalt columns and the impressive Rainbow Falls. Unfortunately, we had to skip these attractions due to road construction and shuttle restrictions on riding with unmuzzled pet. 
+## Mammoth Lakes
 
-**[Yosemite National Park](https://www.nps.gov/yose/index.htm)**
-Tioga Road (Highway 120) ascends to an elevation of around 10,000 feet above the valley, offering breathtaking views and pristine lakes. After winding through the enchanting Tuolumne Meadows, it cuts through the mountains at Tioga Pass. This high country is nearly inaccessible in winter due to heavy snowfall and frozen rivers. Olmsted Point provides an iconic view of the majestic Half Dome. With binoculars, we could see a line of hikers taking the cable route to the top of the dome. Each visit to Yosemite National Park leaves one more in awe of its granite cliffs, waterfalls, and ancient sequoias.
+Our base for the trip was Mammoth Lakes, a town nestled in California’s Sierra Nevada mountains. It’s famous for Mammoth Mountain, which offers skiing during the season, and the [Devils Postpile National Monument](https://www.nps.gov/depo/index.htm), known for its basalt columns and the impressive Rainbow Falls. Unfortunately, we had to skip this attraction due to road construction and shuttle rules that require pets to be muzzled on board.
 
-**[Bodie State Historic Park](https://www.parks.ca.gov/?page_id=509)**
+## [Yosemite National Park](https://www.nps.gov/yose/index.htm)
+
+Tioga Road (Highway 120) climbs to an elevation of around 10,000 feet, offering breathtaking views and pristine lakes. After winding through the enchanting Tuolumne Meadows, it cuts through the mountains at Tioga Pass. This high country is nearly inaccessible in winter due to heavy snowfall and frozen rivers. Olmsted Point provides an iconic view of the majestic Half Dome. With binoculars, we could see a line of hikers taking the cable route to the top of the dome. Every visit to Yosemite leaves you more in awe of its granite cliffs, waterfalls, and ancient sequoias.
+
+## [Bodie State Historic Park](https://www.parks.ca.gov/?page_id=509)
+
 Bodie is one of the best-preserved examples of a California gold mining ghost town. At its peak, Bodie even had its own bank.
 
-**[Mono Lake Tufa State Natural Reserve](https://www.parks.ca.gov/?page_id=514)**
+## [Mono Lake Tufa State Natural Reserve](https://www.parks.ca.gov/?page_id=514)
+
 Mono Lake is a majestic body of water spanning about 65 square miles. This ancient lake, over 1 million years old, is dotted with limestone formations known as “tufa towers.” These calcium-carbonate spires and knobs are formed by the interaction of freshwater springs and the alkaline lake water.
 
-**[Ancient Bristlecone Pine Forest](https://www.fs.usda.gov/recarea/inyo/recarea/?recid=70821)**
+## [Ancient Bristlecone Pine Forest](https://www.fs.usda.gov/r05/inyo/recreation/ancient-bristlecone-pine-forest)
+
 High in the White Mountains, at an elevation of around 10,000 feet, you’ll find some of the oldest living trees on Earth, dating back over 4,000 years. These ancient trees are characterized by their weathered, twisted forms and beautifully colored wood.
 
+Desert to alpine, ghost town to glacier-carved granite, all on one highway. That range, more than any single stop, is what makes 395 worth the trip.
+
+For another road-trip find, read about my [Yellowstone detour to a computer museum](/posts/Computing-History/).

@@ -1,34 +1,42 @@
 ---
 layout: post
-title:  "Delivering software with high agility and quality – how to measure?"
-date:  2018-03-05 12:20:26 -0700
+title: "Tempo and Stability: Measuring Software Delivery"
+date: 2018-03-05 12:20:26 -0700
 categories: [Technology]
 tags: [revenue growth]
-description:  Technology, people, and process capabilities drive higher software delivery and organizational performance
+description: "Tempo and stability explained: the four DORA metrics that measure software delivery performance, and why top teams score high on both speed and quality."
 toc: false
-pin: 
 comments: false
+canonical_url: https://clptr.com/tempo-and-stability-how-to-measure-software-delivery-performance
+image:
+  path: https://ketanhm.github.io/images/tempo_stability_cover.png
+  alt: "Tempo and Stability: How to Measure Software Delivery Performance"
 ---
 
-Continuous delivery approach enables software team to consistently deliver high-quality software at speed.  
+Continuous delivery lets a software team ship high-quality software quickly and consistently. Those two qualities, speed and quality, are measured separately: tempo captures how fast changes move, and stability captures how good those changes are and how quickly the team recovers when one fails.
 
-Tempo measures the velocity of changes that are being made, and stability metrics measures the quality of the changes delivered and the team’s ability to repair failures. 
+These metrics only mean something in context. They should be measured at the application or service level, and compared only against similar applications, industries, and user bases — a consumer mobile app and a mainframe batch job have no business being held to the same bar.
 
-These metrics measurement must be at application or service level and between similar applications, industry, users (context matters). 
+![DevOps metrics: deployment frequency, lead time, change failure rate and mean time to recovery](https://ketanhm.github.io/images/tempo_stability.png){: w="2200" h="1120" }
 
-![Speed and Stability in Software Development](https://ketanhm.github.io/images/tempo-stability.png){: w="700" h="400" }
+## The four DORA metrics
 
-Top performing organizations have high scores on all 4 metrics. Low performers have the challenge/tradeoffs between tempo vs stability. 
+That gives four metrics, two per dimension. Tempo is deployment frequency (how often software or a change ships to production) and delivery lead time (how long it takes a code check-in to reach production). Stability is change failure rate (how often a production change causes an error) and mean time to recovery (how long it takes to repair a defect once one happens).
 
-Keeping the size of change small for an application helps. It moves to delivery faster and also easier to recover from failure.
+## Top performers don’t trade speed for stability
 
-[DORA](https://dora.dev/) runs a research program that and seeks to understand the capabilities that drive software delivery and operations performance. They have a [quick-check](https://dora.dev/quickcheck/) survey on their website, that helps to assess your software delivery performance and recommend improvement areas. 
+Here's the finding that matters most: top-performing organizations score high on all four metrics at once. Speed and stability aren't opposite ends of a dial you turn one way or the other — that tradeoff is what low performers experience, not what elite performers accept. Getting both at once is the real mark of a [mature delivery organization](/posts/Agility.mardown/).
 
-Good reads on modern software development process
-- Lean Enterprise: How High-Performance Organizations Innovate at Scale 
+## Start with smaller changes
+
+Batch size is the biggest lever for getting there. Keeping the size of each change small helps on both dimensions at once — a smaller change ships faster, and when it does fail, it's far easier to isolate and recover from than a large one.
+
+[DORA](https://www.dora.dev/) researches the capabilities that drive software delivery and operational performance. Their [quick-check survey](https://dora.dev/quickcheck/?v=2025) is a fast way to assess where your own organization stands on these four metrics and where to focus next.
+
+Good reads on modern software delivery:
+
+- Lean Enterprise: How High-Performance Organizations Innovate at Scale
 - The DevOps Handbook: How to Create World-Class Agility, Reliability, & Security in Technology Organizations
 - Accelerate: Building and Scaling High Performing Technology Organizations
-- The Phoenix Project: A Novel about IT, DevOps, and Helping Your Business Win 
-- Continuous Delivery: Reliable Software Releases through Build, Test, and Deployment Automation
-
-
+- The Phoenix Project: A Novel About IT, DevOps, and Helping Your Business Win
+- Continuous Delivery: Reliable Software Releases Through Build, Test, and Deployment Automation

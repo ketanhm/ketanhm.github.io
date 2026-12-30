@@ -1,82 +1,94 @@
 ---
 layout: post
-title:  "Generative Artificial Intelligence and Foundation Models"
-date:  2024-12-02 12:20:26 -0700
+title: "Generative AI and Foundation Models, Explained"
+date: 2024-12-02 12:20:26 -0700
 categories: [Technology]
 tags: [revenue growth, cost optimization]
-description: Newer applications leverage foundation models to enable Gen AI capabilities into core workflows, driving automation, and increasing productivity
+description: "What generative AI and foundation models are, how they differ from machine learning and deep learning, plus enterprise use cases, limits, and cost factors."
 toc: false
-pin: 
 comments: true
+canonical_url: https://clptr.com/generative-artificial-intelligence-genai-and-foundation-models-fm
+image:
+  path: https://ketanhm.github.io/images/genai_fm.png
+  alt: "Generative AI foundation model powering applications for code, chat, search, text, image, audio, and video."
 ---
 
-**Artificial Intelligence** (AI), **Generative Artificial Intelligence** (Gen AI), **Machine Learning** (ML), **Deep Learning** have emerged as the most buzzed-about technologies in today’s business landscape. These terms are frequently used interchangeably. However there is a significant distinction.
+**Artificial intelligence (AI)**, **generative AI (Gen AI)**, **machine learning (ML)**, and **deep learning** are among the most talked-about technologies in business today. The terms are often used interchangeably, but they mean different things.
 
-![Artificial Intelligence](https://ketanhm.github.io/images/ai.jpg){: w="700" h="400" }
+![Diagram showing four nested layers of artificial intelligence, machine learning, deep learning, and generative AI.](https://ketanhm.github.io/images/ai_hierarchy.png){: w="2400" h="1440" }
+
+AI, machine learning, deep learning, and Gen AI aren't competing terms. They're four nested layers, each a narrower technique inside the one before it. AI is the broadest: any technology that empowers computers to perform sophisticated tasks like visual recognition, language comprehension, data analysis, and recommendations. Machine Learning is the subset of AI that processes historical data, recognizes patterns, and forecasts relationships it hasn't seen before. Deep Learning is the subset of ML that uses artificial neural networks, modeled loosely after the human brain, to find intricate patterns across very large datasets. And Gen AI is the subset of deep learning purpose-built to generate new content — text, images, video, audio, or code — instead of just classifying or predicting against existing data. Each layer inherits everything the one before it can do, and adds a narrower specialization on top.
 
 ## Generative Artificial Intelligence (Gen AI)
-Gen AI helps to create new content such as text, images, videos, audio, or software code in response to a user's request. It harnesses the power of deep learning models, which mimic the human brain's learning (neural networks) and decision-making processes. 
 
-Gen AI approaches
-- Generative Adversarial Networks (GANs)
-- Variational Autoencoders (VAEs)
-- Large Language Models (LLMs)
+Gen AI creates new content — text, images, video, audio, or software code — in response to a user's request. It runs on deep learning models built as neural networks, which use that structure to mimic how the human brain learns and makes decisions.
+
+Gen AI is built on a few core approaches:
+
+- **Generative Adversarial Networks (GANs)** — two neural networks, a generator and a discriminator, trained against each other until the generator's output is convincing
+- **Variational Autoencoders (VAEs)** — models that learn a compressed representation of the data and generate new examples from it
+- **Large Language Models (LLMs)** — models trained on massive text corpora to generate and reason over language
 
 ## Foundation Models (FMs)
-Recent advancements have led to generative models capable of producing high-quality, realistic images, music, and text. These breakthroughs are largely due to FMs, a type of LLM that learns from extensive datasets. These FMs are pre-trained on massive datasets through self-supervised learning methods. They are referred to as "foundation" models because they provide a robust base for downstream applications by learning generalizable patterns and representations. Typically, FM consist of numerous layers and parameters, enabling them to capture complex relationships between input data and output predictions.
+
+Recent advancements have produced generative models capable of high-quality, realistic images, music, and text. These breakthroughs are largely due to foundation models — large-scale models, of which LLMs are one type — pre-trained on massive datasets through self-supervised learning. They're called "foundation" models because they provide a robust base for downstream applications by learning generalizable patterns and representations that other, more specific models can build on. FMs typically consist of numerous layers and parameters, which is what lets them capture complex relationships between input data and output predictions.
 
 | Company | FM | Link |
-|:--------|:--------|:--------|
+| --- | --- | --- |
 | AI21 Labs | Jamba | [AI21 Labs Jamba](https://www.ai21.com) |
 | Alibaba Cloud | Qwen | [Alibaba Cloud Tongyi Qianwen](https://www.alibabacloud.com/en/solutions/generative-ai/qwen?_p_lc=1#J_6640305320) |
-| Anthropic | Claude | [Anthropic Claude](https://www.anthropic.com/claude) |
+| Anthropic | Claude | [Anthropic Claude](https://www.anthropic.com/claude) |
 | Amazon | Nova | [AWS Nova](https://aws.amazon.com/ai/generative-ai/nova/) |
-| Cohere | Command | [Cohere Command](https://cohere.ai/command)|
-| Google | Gemini | [Google Gemini](https://ai.google/get-started/our-models/)|
+| Cohere | Command | [Cohere Command](https://cohere.ai/command) |
+| Google | Gemini | [Google Gemini](https://ai.google/get-started/our-models/) |
 | Meta | Llama | [Facebook Llama](https://ai.meta.com/resources/models-and-libraries/#models) |
 | Microsoft | Phi | [Microsoft Phi](https://ai.azure.com/explore/models?selectedCollection=phi) |
-| Mistral AI_ | Mistral | [Mistral](https://docs.mistral.ai/getting-started/models/models_overview/) |
-| OpenAI | GPT | [Open AI GPT](https://platform.openai.com/docs/models)|
+| Mistral AI | Mistral | [Mistral](https://docs.mistral.ai/getting-started/models/models_overview/) |
+| OpenAI | GPT | [Open AI GPT](https://platform.openai.com/docs/models) |
 | Stability AI | Stable Diffusion | [Stability AI](https://stability.ai/stable-image) |
 
-## Popular FMs
-Foundation models (FMs) are regularly fine-tuned and updated multiple times a year to enhance their performance. Based on how-accessed, they can be "open" foundation models (accessible to the public, often with open-source code), "closed" foundation models (restricted access, proprietary code), and "limited" foundation models (partially accessible, with controlled usage through APIs or specific access tiers).
+## Open, Closed and Limited FMs
 
+Foundation models are fine-tuned and updated multiple times a year to improve performance. Based on how they're accessed, they fall into three categories: open foundation models (accessible to the public, often with open-source code), closed foundation models (restricted access, proprietary code), and limited foundation models (partially accessible, with controlled usage through APIs or specific access tiers).
 
-## Enterprise Use Case/s
-- Code: generation, completion, translation, explaining, bug detection/fix
-- Chat: text/voice, customer support, virtual assistant
-- Search: contextual, personalized, answering
-- Text: generation, summarization, extraction, rephrase
-- Image:generation, classification
-- Audio: generation, ...
-- Video: generation, ...
+## Enterprise Use Cases
+
+- **Code:** generation, completion, translation, explanation, bug detection and fixes
+- **Chat:** text and voice, customer support, virtual assistants
+- **Search:** contextual, personalized, question answering
+- **Text:** generation, summarization, extraction, rephrasing
+- **Image:** generation, classification
+- **Audio:** generation, transcription, voice cloning
+- **Video:** generation, summarization, editing
 
 ## Limitations of FMs
-- Hallucination (no accuracy of output)
-- Bias (from underlying training data)
-- Infringement (Copyright/IP)
+
+- **Hallucination** — confidently generating output that's inaccurate or entirely fabricated
+- **Bias** — inherited from the underlying training data
+- **Infringement** — copyright and IP risk in generated output
 
 ## Overcoming Limitations
-New content (text, code, audio/video) generation can be useful for brainstorming and fostering creativity, FMs generally require guidance to accomplish specific tasks in enterprise setting. 
 
-- **Fine tuning**: Using the base model’s previous knowledge as a starting point, fine-tuning tailors the model by tuning it with a smaller, task-specific dataset. This process changes the parameter weights for a model whose weights were set through prior training to optimize the model for a task.
+New content generation — text, code, audio, video — is genuinely useful for brainstorming and fostering creativity, but FMs generally need guidance to accomplish specific tasks in an enterprise setting.
 
-- **Prompt tuning**: Adjusts the content of the prompt that is passed to the model to guide the model to generate output that matches a pattern you specify. The underlying foundation model and its parameter weights are not changed. Only the prompt input is altered.
+- **Fine-tuning:** Tailors the base model with a smaller, task-specific dataset, building on what it already knows. This adjusts the parameter weights to optimize the model for a specific task.
+- **Prompt tuning:** Adjusts the content of the prompt passed to the model to guide it toward output that matches a pattern you specify. The underlying foundation model and its parameter weights don't change — only the prompt input does.
+- **Retrieval-augmented generation (RAG):** A framework that combines LLMs with information retrieval systems — [enterprise data](/posts/Data-Foundation/), a knowledge base, a source repository — to improve the accuracy and relevance of Gen AI responses. RAG grounds outputs in verifiable sources, reducing the risk of misinformation and biased results.
+- **Reinforcement learning from human feedback (RLHF):** Uses human feedback to optimize the model and make its outcomes more accurate.
 
-- **Retrieval-augmented generation** (RAG): a framework that combines LLMs with information retrieval systems (e.g. Enterprise data, Knowledge base, source repository) to improve the accuracy and relevance of Gen AI responses. RAG helps by grounding (ability to connect model output to verifiable sources of information) Gen AI outputs in factual data, reducing the risk of misinformation and biased results.
+## Cost Considerations
 
-- **Reinforcement learning (RLHF)**: uses human feedback to optimize models and make outcomes accurate.
+Many organizations experiment with Gen AI without accounting for its true cost of ownership, especially compute. As they scale or move to production, those costs can climb enough that executives cancel or delay initiatives.
 
-## Costs Considerations
-Many organizations begin by experimenting with Gen AI without fully accounting for the true cost of ownership, particularly computing costs. As they scale or transition to production, the expenses can become a significant concern, even prompting executives to cancel or delay their initiatives due to cost concerns.
+Every Gen AI project needs a thorough business case and return-on-investment (ROI) analysis, in both the experimental and production phases. That step keeps the initiative aligned with business objectives, financially viable, and grounded in realistic expectations.
 
-Developing a thorough business case and return on investment (ROI) analysis is essential for both the experimental and production phases of any Gen AI project. This critical step helps ensure that your initiative is aligned with business objectives, financially viable, and sets realistic expectations for outcomes.
-
-Another potential solution for managing compute costs is using a hybrid cloud approach. Alternatively, utilizing task-specific Fine-tuned Models (FMs) or **Small Language Models** (SLMs) can be an efficient option. These smaller models require less memory and computation power compared to Large Language Models (LLMs), making them suitable for deployment on edge devices, mobile apps, or offline environments without a data network.
+A hybrid cloud approach is one way to manage compute costs. Another is using task-specific fine-tuned models, or Small Language Models (SLMs), instead of a full-scale LLM. These smaller models need less memory and compute than large language models, which makes them a good fit for edge devices, mobile apps, or [offline environments](/posts/Local-First-AI-CLI/) without a data connection.
 
 ## Selection Criteria
-- Quantifiable Return on investment (ROI)
+
+- Quantifiable return on investment (ROI)
 - Customizable for the enterprise
-- Performance, accuracy
+- Performance and accuracy
 - Integration with existing IT systems
+
+None of these criteria matter in isolation — a model that scores well on accuracy but can't integrate with existing systems, or one that's cheap to run but can't be customized, fails the business case just as surely as one that's simply too expensive.
