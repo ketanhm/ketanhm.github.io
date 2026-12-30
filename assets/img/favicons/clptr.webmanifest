@@ -1,0 +1,15 @@
+{
+  "name": "Client Partner | Technology Enthusiast",
+  "short_name": "Client Partner | Technology Enthusiast",
+  "icons": [
+    {
+      "src": "/assets/img/favicons/clptr-digital-favicon.png",
+      "sizes": "532x532",
+      "type": "image/png"
+    }
+  ],
+  "start_url": "/index.html",
+  "theme_color": "#2a1e6b",
+  "background_color": "#ffffff",
+  "display": "fullscreen"
+}
