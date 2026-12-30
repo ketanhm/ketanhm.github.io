@@ -14,13 +14,13 @@ timezone: America/Los_Angeles
 # jekyll-seo-tag settings › https://github.com/jekyll/jekyll-seo-tag/blob/master/docs/usage.md
 # ↓ --------------------------
 
-title: Client Partner  | Technology Enthusiast # the main title
+title: Ketan Momaya | Client Partner # the main title
 
 tagline: Sharing personal insights and experiences, learned from my career journey as a trusted advisor to enterprises # it will display as the sub-title
 
 description: >- # used by seo meta and the atom feed
   Elevate your business with cutting-edge digital technology consulting solutions. My expertise lies in 
-  matching enterprise needss with software solutions that leverage digital - cloud,  experience, data, and global delivery.
+  matching enterprise needs with software solutions that leverage digital - cloud,  experience, data, and global delivery.
 
 # Fill in the protocol & hostname for your site.
 # e.g. 'https://username.github.io', note that it does not end with a '/'.
@@ -44,7 +44,7 @@ social:
     # The first element serves as the copyright owner's link
     - https://www.linkedin.com/in/ketanmomaya
     #- https://twitter.com/username # change to your twitter homepage
-    - https://github.com/username # change to your github homepage
+    - https://github.com/ketanhm # change to your github homepage
     # Uncomment below to add more social links
     # - https://www.facebook.com/username
 
