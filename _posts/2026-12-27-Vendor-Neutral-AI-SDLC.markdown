@@ -3,7 +3,7 @@ layout: post
 title: "Fast Agents, Slow Process: A Vendor-Neutral AI SDLC"
 date: 2026-12-27 12:20:26 -0800
 categories: [Technology]
-tags: [ai sdlc, software delivery]
+tags: [cost optimization, revenue growth]
 description: "Build an AI SDLC around specs, agents and automated gates. Compare GitHub Speckit, BMAD and GSD, and see which fits your coding agent and team."
 toc: true
 comments: true
