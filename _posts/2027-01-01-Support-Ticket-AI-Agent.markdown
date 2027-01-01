@@ -3,7 +3,7 @@ layout: post
 title: "A Support Ticket AI Agent Built on a Local LLM"
 date: 2027-01-01 08:00:00 -0800
 categories: [Technology]
-tags: [ai agents, local llm]
+tags: [cost optimization, revenue growth]
 description: "How an AI agent on a local LLM sorts support tickets into 11 queues at 97.9% intent accuracy, and passes the ones it isn't sure about to a person."
 toc: true
 comments: true
